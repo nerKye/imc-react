@@ -1,0 +1,61 @@
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background: #eef2f0;
+  color: #1c2b26;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 48px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 480px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 10px 30px rgba(28, 43, 38, 0.08);
+}
+
+h1 { font-size: 26px; }
+.subtitulo { color: #5b6b66; margin: 6px 0 24px; font-size: 15px; }
+
+.formulario { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.formulario label { min-width: 0; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; }
+.formulario input {
+  font: inherit; font-weight: 400; font-size: 16px;
+  width: 100%; min-width: 0;
+  padding: 10px 12px; border: 1px solid #c9d3cf; border-radius: 8px;
+}
+.formulario input:focus { outline: 2px solid #1f7a5c; border-color: transparent; }
+
+.erro { grid-column: 1 / -1; color: #b3261e; font-size: 14px; }
+
+.botoes { grid-column: 1 / -1; display: flex; gap: 12px; }
+.botoes button {
+  flex: 1; font: inherit; font-weight: 600; padding: 12px;
+  border-radius: 8px; border: none; cursor: pointer;
+  background: #1f7a5c; color: #fff;
+}
+.botoes button:hover { background: #18634a; }
+.botoes .secundario { background: #e3e9e6; color: #1c2b26; }
+.botoes .secundario:hover { background: #d4dcd8; }
+
+.resultado {
+  margin-top: 24px; padding: 20px; border-radius: 12px;
+  background: #e8f4ef; text-align: center;
+  display: flex; flex-direction: column; gap: 4px;
+}
+.resultado strong { font-size: 40px; color: #1f7a5c; }
+
+.tabela { width: 100%; margin-top: 24px; border-collapse: collapse; font-size: 15px; }
+.tabela th, .tabela td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #e3e9e6; }
+.tabela th { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: #5b6b66; }
+.tabela tr.ativa td { background: #1f7a5c; color: #fff; font-weight: 600; }
+
+@media (max-width: 420px) {
+  .container { padding: 24px 20px; }
+  .formulario { grid-template-columns: 1fr; }
+}
